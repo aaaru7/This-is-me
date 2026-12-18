@@ -1,0 +1,1127 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#08061c">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+    <meta
+      name="description"
+      content="Arushika Bansal — machine learning researcher working across computer vision, multimodal AI, and generative models."
+    >
+    <title>Arushika Bansal — Researcher &amp; Machine Learning Engineer</title>
+    <link rel="stylesheet" href="styles.css?v=soundtrack-4">
+    <script src="script.js?v=bunny-2" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-light" aria-hidden="true"></div>
+    <div class="cursor-light" id="cursor-light" aria-hidden="true">
+      <div class="sketch-world">
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Convolution scanner</title>
+          <path class="sketch-wash" d="M22 18l111 1 1 93-112-2z"/>
+          <path d="M22 18l111 1 1 93-112-2zM50 19l1 92m27-92 1 92m27-92 1 92M22 41l111 1M22 64l111 1M22 87l111 1M146 63h25l-6-5m6 5-6 5M179 46l22 4-2 28-23-4z"/>
+          <path class="sketch-motion sketch-scan" d="M23 20l54 1 1 43-55-1z"/>
+          <text x="23" y="133">01 / convolution</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Vision Transformer patch tokens</title>
+          <path d="M12 30h54v54H12zM30 30v54M48 30v54M12 48h54M12 66h54M70 57h12l-4-4m4 4-4 4M88 62h12v14H88zM103 62h12v14h-12zM118 62h12v14h-12zM133 62h12v14h-12zM148 62h12v14h-12zM163 62h12v14h-12zM90 14h86v22H90zM180 25h14l-4-4m4 4-4 4"/>
+          <path class="sketch-wash" d="M88 62h12v14H88z"/>
+          <path class="sketch-motion sketch-flow" d="M94 62V36M109 62V36M124 62V36M139 62V36M154 62V36M169 62V36"/>
+          <path class="sketch-motion sketch-hop" d="M12 30h18v18H12z"/>
+          <text class="sk-s" x="106" y="29">transformer</text><text class="sk-s" x="88" y="90">[CLS] + pos</text><text class="sk-s" x="196" y="28">y</text>
+          <text x="12" y="132">02 / ViT</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>CLIP contrastive image-text matching</title>
+          <path d="M8 14h42v30H8zM12 40l10-12 7 8 5-5 12 9M8 60h42v20H8zM58 16l22 6v18l-22 6zM58 56l22 6v14l-22 6zM82 31h24l-4-4m4 4-4 4M82 69h24l-4-4m4 4-4 4M110 14h64v64h-64zM126 14v64M142 14v64M158 14v64M110 30h64M110 46h64M110 62h64"/>
+          <path class="sketch-wash" d="M110 14h16v16h-16zM126 30h16v16h-16zM142 46h16v16h-16zM158 62h16v16h-16z"/>
+          <path class="sketch-motion sketch-pulse sketch-fill" d="M112 16h12v12h-12zM128 32h12v12h-12zM144 48h12v12h-12zM160 64h12v12h-12z"/>
+          <text class="sk-s" x="13" y="73">"a hen"</text><text class="sk-s" x="178" y="48">cos sim</text><text class="sk-s" x="112" y="92">match the diagonal</text>
+          <text x="8" y="128">03 / CLIP</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Vision-language model</title>
+          <path d="M6 32h36v30H6zM10 58l9-12 6 7 4-4 10 9M33 40a3 3 0 1 0 1 0M50 32h30v30H50zM42 47h8M80 47h6M86 39l14 4v8l-14 4zM100 47h8M108 18h62v58h-62zM110 86h12v9h-12zM126 86h12v9h-12zM142 86h12v9h-12zM140 86v-10"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M174 22h42v26h-26l-8 8v-8h-8zM170 40h4"/>
+          <text class="sk-s" x="57" y="50">ViT</text><text class="sk-s" x="87" y="66">proj</text><text x="122" y="52">LLM</text><text class="sk-s" x="180" y="38">a hen!</text><text class="sk-s" x="110" y="106">prompt tokens</text>
+          <text x="6" y="130">04 / VLM</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>ResNet residual skip connection</title>
+          <path d="M22 72h20M42 60h34v24H42zM76 72h10M86 60h34v24H86zM120 72h18M138 72a8 8 0 1 0 16 0 8 8 0 1 0-16 0M146 66v12M140 72h12M154 72h26l-4-4m4 4-4 4"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M28 72C28 16 146 16 146 62M141 56l5 6 5-6"/>
+          <text x="10" y="77">x</text><text class="sk-s" x="49" y="75">conv</text><text class="sk-s" x="93" y="75">conv</text><text class="sk-s" x="68" y="34">identity</text><text class="sk-s" x="156" y="94">F(x) + x</text>
+          <text x="10" y="128">05 / ResNet skip</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Attention across tokens</title>
+          <path d="M12 80l51 1v25l-51-1zM73 80h48v25H73zM131 80l73 1v25l-73-1z"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M36 78Q51 22 96 78M37 78Q91-16 165 78M97 78q34-50 67 0m-9-5 9 5 4-8"/>
+          <text x="23" y="97">a tool</text><text x="83" y="97">in the</text><text x="142" y="97">frame</text>
+          <text x="12" y="129">06 / attention</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Qwen-style decoder block</title>
+          <path d="M40 4h112v114H40zM56 94h80v12H56zM56 70h80v16H56zM56 46h80v12H56zM56 22h80v16H56zM96 118v-12M96 94v-8M96 70v-2M96 60v-2M96 46v-8M96 22v-3M92 64a4 4 0 1 0 8 0 4 4 0 1 0-8 0M96 60v8M92 64h8M92 15a4 4 0 1 0 8 0 4 4 0 1 0-8 0M96 11v8M92 15h8M96 112H48V64h44M100 64h44V15h-44"/>
+          <path class="sketch-motion sketch-rise" d="M93 116h6v-4h-6z"/>
+          <text class="sk-s" x="77" y="103">RMSNorm</text><text class="sk-s" x="68" y="81">GQA + RoPE</text><text class="sk-s" x="77" y="55">RMSNorm</text><text class="sk-s" x="68" y="33">SwiGLU MLP</text><text x="158" y="20">×N</text>
+          <text x="40" y="138">07 / Qwen decoder</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>JEPA joint-embedding predictive architecture</title>
+          <path d="M6 40h40v40H6zM56 18l26 6v24l-26 6zM56 80l26 6v24l-26 6zM46 50l10-14M46 72l10 26M82 36h14M96 26h30v20H96zM126 36h10M136 28h8v16h-8zM82 98h54M136 90h8v16h-8z"/>
+          <path class="sketch-wash" d="M24 44h18v16H24z"/>
+          <path d="M24 44h18v16H24z" stroke-dasharray="3 3"/>
+          <path class="sketch-motion sketch-flow" d="M140 46v42M69 56v24"/>
+          <text class="sk-s" x="61" y="39">ctx</text><text class="sk-s" x="61" y="101">tgt</text><text class="sk-s" x="100" y="39">pred</text><text class="sk-s" x="73" y="70">EMA</text><text class="sk-s" x="150" y="64">L2 in</text><text class="sk-s" x="150" y="74">latent</text><text class="sk-s" x="8" y="90">masked</text>
+          <text x="6" y="136">08 / JEPA</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>A zoo of loss functions</title>
+          <path d="M130 80v36h74M200 112l4 4-4 4"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M134 82q8 28 66 32"/>
+          <text x="8" y="24">ℒ_CE = −Σ y log p̂</text><text x="8" y="48">Dice = 2|A∩B| / |A|+|B|</text><text x="8" y="72">InfoNCE: pull +, push −</text><text x="8" y="96">ℒ₂ = ‖ŷ − y‖²</text><text class="sk-s" x="160" y="94">−log p</text>
+          <text x="8" y="134">09 / losses</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Fully convolutional feature pyramid</title>
+          <path d="M14 84h48v30H14zM22 56h32v20H22zM28 32h20v14H28zM33 10h10v10H33zM38 84v-8M38 56v-10M38 32v-12M120 10h10v10h-10zM115 32h20v14h-20zM109 56h32v20h-32zM101 84h48v30h-48zM125 20v12M125 46v10M125 76v8M160 84h40v30h-40zM149 99h11"/>
+          <path class="sketch-wash" d="M166 106q6-16 18-8t12 10z"/>
+          <path class="sketch-motion sketch-flow" d="M43 15h77M48 39h67M54 66h55M62 99h39"/>
+          <text class="sk-s" x="72" y="34">1×1</text><text class="sk-s" x="164" y="78">per-pixel</text>
+          <text x="14" y="134">10 / FCN · FPN</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Object detection boxes</title>
+          <path d="M8 104h204M32 102q-4-28 20-30 22 0 18 30zM38 74l2-10 8 8m10 0 8-8 2 10M120 100V86l10-12h40l12 12v14zM126 100a6 6 0 1 0 12 0M162 100a6 6 0 1 0 12 0M88 104V70m-8 10 8-10 8 10"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M24 58h54v46H24zM114 68h74v40h-74z"/>
+          <text class="sk-s" x="26" y="54">hen 0.94</text><text class="sk-s" x="116" y="64">car 0.88</text>
+          <text x="8" y="132">11 / object detection</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Instance segmentation masks</title>
+          <path class="sketch-wash" d="M30 90c-8-30 20-52 44-40 22 10 18 44-6 50-16 4-34 2-38-10z"/>
+          <path d="M30 90c-8-30 20-52 44-40 22 10 18 44-6 50-16 4-34 2-38-10zM50 58 36 80M62 54 40 90M74 56 48 98M84 66 64 98M120 96c0-24 18-48 44-44 24 4 28 40 6 52-20 8-50 8-50-8z"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M120 96c0-24 18-48 44-44 24 4 28 40 6 52-20 8-50 8-50-8z"/>
+          <text class="sk-s" x="122" y="34">mask per pixel</text>
+          <text x="20" y="132">12 / segmentation</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Surgical video object tracking</title>
+          <path d="M23 26l172 1-2 82-170 1zM23 39h171M32 33h3m5 0h3m6 0h3m74 15-23 23-38 15m60-30-20 23-33 12m-7-5-8 7 15-2"/>
+          <path class="sketch-motion sketch-track" d="M51 64h21m-21 0v15m0 22h21m-21 0V87m66-23H97m20 0v15m0 22H97m20 0V87"/>
+          <text x="23" y="134">13 / object tracking</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Video understanding with space-time attention</title>
+          <path d="M34 14h60v44H34zM24 24h60v44H24zM14 34h60v44H14zM14 92h80l-4-4m4 4-4 4M100 50h14M114 32h46v36h-46zM160 50h6M166 38h48v24h-48z"/>
+          <path class="sketch-wash" d="M14 34h60v44H14z"/>
+          <path class="sketch-motion sketch-track" d="M30 46h14v12H30z"/>
+          <text class="sk-s" x="50" y="104">time</text><text class="sk-s" x="118" y="47">space ·</text><text class="sk-s" x="118" y="59">time attn</text><text class="sk-s" x="170" y="53">suturing</text>
+          <text x="10" y="132">14 / video understanding</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>RoMa v2 dense matching for video stabilisation</title>
+          <path d="M10 14h62v44H10zM84 18l62-4 3 44-62 4zM10 80v44h196M12 104l8-10 7 16 8-14 9 12 7-15 9 13 8-11 9 14 8-12 9 10 8-13 9 12"/>
+          <path class="sketch-motion sketch-flow" d="M24 26l74 2M40 38l74-1M56 48l74 0M30 50l72 4"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M12 104C60 98 120 106 206 100"/>
+          <text class="sk-s" x="154" y="30">dense</text><text class="sk-s" x="154" y="40">warp</text><text class="sk-s" x="166" y="92">raw</text><text class="sk-s" x="150" y="118">stabilised</text>
+          <text x="10" y="140">15 / RoMa v2 stabilise</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Point-cloud reconstruction</title>
+          <path class="sketch-wash" d="M44 69l56-45 67 19-1 49-58 26-64-20z"/>
+          <path d="M44 69l64 20 59-46-67-19zM44 69v29l64 20 58-26 1-49M108 89v29M60 64l48 16 43-35M72 54l48 16 20-16"/>
+          <path class="sketch-motion sketch-cloud" d="M70 78h.5m18 7h.5m9 15h.5m-38-9h.5m60 9h.5m14-13h.5m13-10h.5m7-16h.5m-56-20h.5m19 5h.5m-27 17h.5m-17 1h.5m43-7h.5m25 32h.5m-68 9h.5"/>
+          <text x="45" y="137">16 / 3D point cloud</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Triangle mesh</title>
+          <path class="sketch-wash" d="M100 50 136 60 118 88 82 80z"/>
+          <path d="M60 30 110 14 160 32 176 76 150 112 92 118 52 92zM60 30l40 20 10-36M100 50l60-18-24 28-36-10M136 60l40 16-58 12 18-28M118 88l32 24-58 6 26-30M118 88 82 80l18-30M82 80l10 38-40-26 30-12M82 80 60 30M118 88 100 50"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M60 30 100 50 136 60 118 88 82 80z"/>
+          <path class="sk-dot" d="M100 50h.5M136 60h.5M118 88h.5M82 80h.5"/>
+          <text class="sk-s" x="172" y="24">V, E, F</text>
+          <text x="52" y="138">17 / meshes</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>3D Gaussian splatting</title>
+          <path d="M10 62l22-12v24zM32 50v24"/>
+          <path d="M32 54 90 30M32 70l58 32" stroke-dasharray="3 4"/>
+          <ellipse cx="120" cy="50" rx="22" ry="10" transform="rotate(-20 120 50)"/>
+          <ellipse class="sketch-wash" cx="150" cy="72" rx="26" ry="12" transform="rotate(25 150 72)"/>
+          <ellipse cx="150" cy="72" rx="26" ry="12" transform="rotate(25 150 72)"/>
+          <ellipse cx="118" cy="88" rx="18" ry="8" transform="rotate(10 118 88)"/>
+          <ellipse cx="182" cy="92" rx="12" ry="6" transform="rotate(60 182 92)"/>
+          <g class="sketch-motion sketch-splat">
+            <ellipse cx="165" cy="40" rx="14" ry="7" transform="rotate(-40 165 40)"/>
+            <ellipse cx="140" cy="102" rx="20" ry="9" transform="rotate(-15 140 102)"/>
+            <ellipse cx="100" cy="66" rx="12" ry="6" transform="rotate(30 100 66)"/>
+          </g>
+          <text class="sk-s" x="96" y="22">μ, Σ, α, SH colour</text>
+          <text x="10" y="136">18 / gaussian splatting</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Diffusion from noise to form</title>
+          <path d="M13 39l49-2 2 50-52 2zM84 38l50 1-1 48-49 1zM154 39l50-2 1 50-51 1zM68 63h11l-4-4m4 4-4 4m64-4h10l-4-4m4 4-4 4M23 49l2 2m12 4 3-3m10-4 2 4M21 71l4-1m11-6 2 3m12 8 3-1M28 80l3-3"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M93 75q16-34 31 0zM161 76l14-24 10 14 7-8 8 18zM191 48a3 3 0 1 0 6 0 3 3 0 1 0-6 0"/>
+          <text x="13" y="113">19 / diffusion</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Gradient descent on a loss surface</title>
+          <path class="sketch-wash" d="M22 30C55 20 59 96 111 99c44 0 64-82 89-79v89H22z"/>
+          <path d="M22 22v89h177m-7-6 7 6-7 6M22 30C55 20 59 96 111 99c44 0 64-82 89-79"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M32 29l17 15m-4-11 4 11-11-3m15 12 16 23m-1-11 1 11-11-4m17 11 22 13m-7-10 7 10-12 1"/>
+          <text x="23" y="134">20 / gradient descent</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>U-Net encoder-decoder with skips</title>
+          <path class="sketch-wash" d="M66 96h12v14H66z"/>
+          <path d="M12 14h10v40H12zM30 46h10v30H30zM48 74h10v22H48zM66 96h12v14H66zM86 74h10v22H86zM104 46h10v30h-10zM122 14h10v40h-10zM22 54l8 4M40 76l8 4M58 96l8 4M78 100l8-6M96 74l8-6M114 46l8-6M132 34h18l-4-4m4 4-4 4"/>
+          <path class="sketch-motion sketch-flow" d="M22 24h100M40 56h64M58 82h28"/>
+          <text class="sk-s" x="58" y="20">skip</text><text class="sk-s" x="154" y="38">mask</text>
+          <text x="12" y="134">21 / U-Net</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Generative adversarial network</title>
+          <path d="M8 30h22v22H8zM30 41h12M42 28h30v26H42zM72 41h14M86 30h30v22H86zM86 80h30v22H86zM88 98l8-9 6 6 5-4 8 7M140 56h34v26h-34zM174 69h12"/>
+          <path class="sketch-wash" d="M140 56h34v26h-34z"/>
+          <path class="sk-dot" d="M13 36h.5M20 43h.5M14 47h.5M24 35h.5"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M116 41l24 22M116 91l24-18"/>
+          <text x="51" y="46">G</text><text x="152" y="74">D</text><text class="sk-s" x="13" y="64">z</text><text class="sk-s" x="188" y="66">real?</text><text class="sk-s" x="188" y="80">fake?</text><text class="sk-s" x="88" y="118">real</text>
+          <text x="8" y="136">22 / GAN</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Variational autoencoder</title>
+          <path d="M8 30h28v40H8zM36 34l24 8v16l-24 8zM60 42h8M60 58h8M68 36h18v12H68zM68 52h18v12H68zM97 50a7 7 0 1 0 14 0 7 7 0 1 0-14 0M86 42l11 6M86 58l11-6M111 50h10M121 42l24-8v32l-24-8zM145 30h28v40h-28z"/>
+          <path class="sketch-motion sketch-pulse sketch-fill" d="M101 50a3 3 0 1 0 6 0 3 3 0 1 0-6 0"/>
+          <text x="16" y="54">x</text><text class="sk-s" x="73" y="45">μ</text><text class="sk-s" x="73" y="61">σ</text><text class="sk-s" x="99" y="36">z ~ q</text><text x="153" y="54">x̂</text><text class="sk-s" x="10" y="96">ℒ = recon + KL(q ‖ p)</text>
+          <text x="8" y="132">23 / VAE</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Unrolled recurrent network</title>
+          <path d="M20 50h30v26H20zM70 50h30v26H70zM120 50h30v26h-30zM170 50h30v26h-30zM35 96V76M85 96V76M135 96V76M185 96V76M35 50V30M85 50V30M135 50V30M185 50V30"/>
+          <path class="sketch-wash" d="M20 50h30v26H20z"/>
+          <path class="sketch-motion sketch-flow" d="M50 63h20M100 63h20M150 63h20"/>
+          <text class="sk-s" x="30" y="107">x₁</text><text class="sk-s" x="80" y="107">x₂</text><text class="sk-s" x="130" y="107">x₃</text><text class="sk-s" x="180" y="107">x₄</text><text class="sk-s" x="30" y="25">h₁</text><text class="sk-s" x="80" y="25">h₂</text><text class="sk-s" x="130" y="25">h₃</text><text class="sk-s" x="180" y="25">h₄</text><text class="sk-s" x="24" y="66">c, h</text>
+          <text x="12" y="132">24 / RNN · LSTM</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Neural radiance field rays</title>
+          <path d="M8 70l22-12v24zM110 40h50v50h-50zM110 40l14-12h50l-14 12M174 28v50l-14 12"/>
+          <path class="sketch-wash" d="M110 40h50v50h-50z"/>
+          <path d="M30 62l170-40M30 70h170M30 78l170 40" stroke-dasharray="3 4"/>
+          <path class="sketch-motion sketch-pulse sk-dot" d="M115 70h.5M128 70h.5M141 70h.5M154 70h.5"/>
+          <text class="sk-s" x="104" y="110">F(x, d) → (c, σ)</text><text class="sk-s" x="8" y="40">volume render</text>
+          <text x="8" y="134">25 / NeRF</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Mixture of experts router</title>
+          <path class="sketch-wash" d="M110 40h34v20h-34zM110 70h34v20h-34z"/>
+          <path d="M8 56h24v20H8zM32 66h12M44 52h30v28H44zM110 10h34v20h-34zM110 40h34v20h-34zM110 70h34v20h-34zM110 100h34v20h-34zM74 66l36-46M74 66l36 44M144 50l26 12M144 80l26-10M170 66a6 6 0 1 0 12 0 6 6 0 1 0-12 0M182 66h22"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M74 66l36-16M74 66l36 14"/>
+          <text class="sk-s" x="46" y="69">router</text><text class="sk-s" x="120" y="23">E1</text><text class="sk-s" x="120" y="53">E2</text><text class="sk-s" x="120" y="83">E3</text><text class="sk-s" x="120" y="113">E4</text><text class="sk-s" x="152" y="40">top-2</text>
+          <text x="8" y="140">26 / mixture of experts</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>LoRA low-rank adapters</title>
+          <path class="sketch-wash" d="M14 30h60v60H14z"/>
+          <path d="M14 30h60v60H14zM100 30h14v60h-14zM124 52h60v14h-60z"/>
+          <path class="sketch-motion sketch-pulse sketch-fill" d="M101 31h12v58h-12zM125 53h58v12h-58z"/>
+          <text x="30" y="64">W₀ ❄</text><text x="84" y="65">+</text><text class="sk-s" x="103" y="100">A</text><text class="sk-s" x="188" y="62">B</text><text class="sk-s" x="130" y="86">r ≪ d</text><text class="sk-s" x="14" y="110">h = W₀x + BAx</text>
+          <text x="14" y="134">27 / LoRA</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Key-value cache for decoding</title>
+          <path d="M30 20h60v12H30zM30 34h60v12H30zM30 48h60v12H30zM30 62h60v12H30zM110 20h60v12h-60zM110 34h60v12h-60zM110 48h60v12h-60zM110 62h60v12h-60zM30 76h60v12H30zM110 76h60v12h-60zM190 82h22"/>
+          <path class="sketch-motion sketch-pulse sketch-fill" d="M31 77h58v10H31zM111 77h58v10h-58z"/>
+          <text class="sk-s" x="44" y="14">K cache</text><text class="sk-s" x="124" y="14">V cache</text><text class="sk-s" x="190" y="76">q_t</text><text class="sk-s" x="30" y="106">reuse the past, append the new</text>
+          <text x="30" y="132">28 / KV cache</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Byte-pair tokenization</title>
+          <path d="M27 70v14M68 70v14M112 70v14"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M12 50h30v20H12zM46 50h44v20H46zM94 50h36v20H94z"/>
+          <text x="14" y="32">unbelievable</text><text class="sk-s" x="20" y="64">un</text><text class="sk-s" x="52" y="64">believ</text><text class="sk-s" x="101" y="64">able</text><text class="sk-s" x="18" y="96">412</text><text class="sk-s" x="56" y="96">9031</text><text class="sk-s" x="102" y="96">540</text><text class="sk-s" x="144" y="40">e + r → er</text><text class="sk-s" x="144" y="56">th + e → the</text>
+          <text x="12" y="130">29 / tokenization (BPE)</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Promptable segmentation</title>
+          <path class="sketch-wash" d="M30 80c0-26 22-44 44-40 20 4 26 30 14 44-12 12-58 14-58-4z"/>
+          <path d="M10 14h110v90H10zM126 60h16l-4-4m4 4-4 4M146 40h60v40h-60z"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M30 80c0-26 22-44 44-40 20 4 26 30 14 44-12 12-58 14-58-4z"/>
+          <path class="sk-dot" d="M70 62h.5"/>
+          <path class="sketch-motion sketch-pulse" d="M64 62a6 6 0 1 0 12 0 6 6 0 1 0-12 0"/>
+          <text class="sk-s" x="160" y="63">mask ✓</text><text class="sk-s" x="138" y="98">click · box · text</text>
+          <text x="10" y="130">30 / SAM</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>DINO self-distillation</title>
+          <path d="M8 50h30v30H8zM50 20h30v30H50zM50 84h20v20H50zM94 22l26 6v18l-26 6zM94 80l26 6v18l-26 6zM38 60l12-25M38 70l12 24M80 35h14M70 94h24M120 37h20M120 95h20"/>
+          <path d="M107 78V54" stroke-dasharray="3 3"/>
+          <path class="sketch-motion sketch-flow" d="M160 44v46"/>
+          <text class="sk-s" x="144" y="41">p_t</text><text class="sk-s" x="144" y="99">p_s</text><text class="sk-s" x="166" y="70">H(p_t, p_s)</text><text class="sk-s" x="110" y="68">EMA</text><text class="sk-s" x="128" y="20">centre + sharpen</text>
+          <text x="8" y="132">31 / DINO</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Pose keypoints and co-speech gesture</title>
+          <path d="M51 28a9 9 0 1 0 18 0 9 9 0 1 0-18 0M60 37v38M60 46l-22 14-6 18M60 46l20 10 18-14M60 75l-14 32M60 75l14 32M120 20h80v28h-60l-10 10v-10h-10z"/>
+          <path class="sk-dot" d="M60 46h.5M38 60h.5M32 78h.5M80 56h.5M98 42h.5M60 75h.5M46 107h.5M74 107h.5"/>
+          <path class="sketch-motion sketch-pulse" d="M98 42l6-8M98 42l9-3M98 42l8 2M106 26q6 6 0 12M112 22q9 10 0 20"/>
+          <text class="sk-s" x="128" y="37">"…this big!"</text><text class="sk-s" x="120" y="80">gesture ↔ speech</text><text class="sk-s" x="120" y="96">17 keypoints</text>
+          <text x="20" y="134">32 / pose &amp; gesture</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Dense optical flow field</title>
+          <path class="sketch-wash" d="M96 60a8 8 0 1 0 16 0 8 8 0 1 0-16 0"/>
+          <path d="M96 60a8 8 0 1 0 16 0 8 8 0 1 0-16 0"/>
+          <path class="sketch-motion sketch-pulse" d="M16 24l14-4M56 22l16-2M96 20h16M136 22l16 2M176 24l14 4M16 48l12-8M56 46l14-4M136 46l14 4M176 48l12 8M16 72l12 8M56 74l14 4M136 74l14-4M176 72l12-8M16 96l14 4M56 98l16 2M96 100h16M136 98l16-2M176 96l14-4"/>
+          <path d="M16 24h.5M56 22h.5M96 20h.5M136 22h.5M176 24h.5M16 48h.5M56 46h.5M136 46h.5M176 48h.5M16 72h.5M56 74h.5M136 74h.5M176 72h.5M16 96h.5M56 98h.5M96 100h.5M136 98h.5M176 96h.5" stroke-width="4"/>
+          <text class="sk-s" x="138" y="118">(u, v) per pixel</text>
+          <text x="12" y="134">33 / optical flow</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Two-view epipolar geometry</title>
+          <path d="M30 100h160M40 70l30 14M150 84l30-14M22 100h16v10H22zM182 100h16v10h-16z"/>
+          <path class="sk-dot" d="M110 24h.5"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M30 100L110 24 190 100"/>
+          <text x="114" y="22">X</text><text class="sk-s" x="84" y="120">x′ᵀ F x = 0</text><text class="sk-s" x="96" y="96">baseline</text>
+          <text x="22" y="140">34 / epipolar geometry</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Graph neural network message passing</title>
+          <path class="sketch-wash" d="M102 66a8 8 0 1 0 16 0 8 8 0 1 0-16 0"/>
+          <path d="M28 34a8 8 0 1 0 16 0 8 8 0 1 0-16 0M22 96a8 8 0 1 0 16 0 8 8 0 1 0-16 0M102 66a8 8 0 1 0 16 0 8 8 0 1 0-16 0M178 30a8 8 0 1 0 16 0 8 8 0 1 0-16 0M176 100a8 8 0 1 0 16 0 8 8 0 1 0-16 0M102 116a8 8 0 1 0 16 0 8 8 0 1 0-16 0M44 34l134-4M38 96l138 4"/>
+          <path class="sketch-motion sketch-flow" d="M42 38l60 24M36 92l66-22M180 34l-64 28M178 96l-62-26M110 108V74"/>
+          <text class="sk-s" x="64" y="14">h_v ← σ(W · Σ h_u)</text>
+          <text x="20" y="140">35 / GNN message passing</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Reinforcement learning loop</title>
+          <path d="M40 18h80v30H40zM40 92h80v30H40zM126 103l-6 4 6 4M34 29l6 4-6 4"/>
+          <path class="sketch-wash" d="M40 18h80v30H40z"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M120 33h40v74h-40M40 107H20V33h20"/>
+          <text x="56" y="38">agent π</text><text class="sk-s" x="54" y="110">environment</text><text class="sk-s" x="166" y="74">aₜ</text><text class="sk-s" x="0" y="74">sₜ, rₜ</text><text class="sk-s" x="160" y="22">max Σ γᵗ rₜ</text>
+          <text x="40" y="140">36 / RL loop</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Knowledge distillation</title>
+          <path class="sketch-wash" d="M12 20l50 10v50l-50 10z"/>
+          <path d="M12 20l50 10v50l-50 10zM150 40l30 8v24l-30 8zM62 55h16M122 55h24"/>
+          <path class="sketch-motion sketch-pulse sk-dot" d="M86 70V40M96 70V56M106 70v-8M116 70V50"/>
+          <text class="sk-s" x="16" y="58">teacher</text><text class="sk-s" x="146" y="94">student</text><text class="sk-s" x="74" y="86">softmax(z / T)</text><text class="sk-s" x="56" y="106">ℒ_KD = KL(p_T ‖ p_S)</text>
+          <text x="12" y="132">37 / distillation</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Quantization from float to int8</title>
+          <path d="M14 110h190M14 110V14"/>
+          <path d="M14 110 200 20" stroke-dasharray="3 4"/>
+          <path class="sketch-motion sketch-trace" pathLength="1" d="M14 110h26V98h26V86h26V74h26V62h26V50h26V38h26V26"/>
+          <text class="sk-s" x="20" y="28">q = round(x / s) + z</text><text class="sk-s" x="130" y="124">fp32 → int8</text>
+          <text x="14" y="140">38 / quantization</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Retrieval-augmented generation</title>
+          <path d="M8 20h56v20H8zM64 30h16M80 22c0-6 40-6 40 0v30c0 6-40 6-40 0zM80 22c0 6 40 6 40 0M84 74h24v30H84zM90 70h24v30M88 82h14M88 90h14M88 98h10M146 50h50v34h-50zM196 67h12M64 36q50 0 82 20"/>
+          <path class="sketch-wash" d="M146 50h50v34h-50z"/>
+          <path class="sketch-motion sketch-flow" d="M100 56v12M114 88h32"/>
+          <text class="sk-s" x="14" y="33">query?</text><text x="158" y="72">LLM</text><text class="sk-s" x="106" y="66">top-k</text><text class="sk-s" x="126" y="110">grounded answer</text>
+          <text x="8" y="134">39 / RAG</text>
+        </svg>
+        <svg class="ml-sketch" viewBox="0 0 220 145" focusable="false">
+          <title>Selective state-space model</title>
+          <path d="M14 64h26v20H14zM58 64h26v20H58zM102 64h26v20h-26zM146 64h26v20h-26zM27 104V84M71 104V84M115 104V84M159 104V84"/>
+          <path class="sketch-wash" d="M146 64h26v20h-26z"/>
+          <path class="sketch-motion sketch-flow" d="M40 74h18M84 74h18M128 74h18M172 74h18"/>
+          <text class="sk-s" x="10" y="24">hₜ = Ā hₜ₋₁ + B̄ xₜ</text><text class="sk-s" x="10" y="40">yₜ = C hₜ</text><text class="sk-s" x="124" y="40">Δ(x): selective</text><text class="sk-s" x="22" y="78">h</text><text class="sk-s" x="66" y="78">h</text><text class="sk-s" x="110" y="78">h</text><text class="sk-s" x="154" y="78">h</text>
+          <text x="10" y="130">40 / Mamba · SSM</text>
+        </svg>
+      </div>
+    </div>
+    <p class="sketch-hint" id="sketch-hint" aria-hidden="true"><span>✦</span> Drag any empty space to roam the ML sketchbook. Scroll moves it too.</p>
+    <div class="pixel-companion" id="pixel-companion" aria-hidden="true">
+      <svg viewBox="0 0 40 40" shape-rendering="crispEdges" focusable="false">
+        <g class="bot-prop prop-hoop">
+          <path fill="#f4f1ff" stroke="#262046" stroke-width=".8" d="M53-10h3v14h-3z"/>
+          <path fill="none" stroke="#ff7a3c" stroke-width="1.4" d="M44 2h9"/>
+          <path fill="none" stroke="#f4f1ff" stroke-width=".6" d="M45 2l1 6m2-6v6m3-6-1 6m-4.5-3h5"/>
+        </g>
+        <g class="bot-prop prop-floor">
+          <path class="floor-a" fill="#ff7ac0" d="M3 37h8v2H3zm22 0h8v2h-8z"/>
+          <path class="floor-b" fill="#7be6ff" d="M14 37h8v2h-8zm22 0h3v2h-3zM0 37h2v2H0z"/>
+        </g>
+        <g class="bot-pose">
+          <g class="bot-prop prop-skate">
+            <path fill="#ff8fc8" stroke="#262046" stroke-width=".8" d="M4 37h32v2H4zM3 36h2v2H3zm32 0h2v2h-2z"/>
+            <path fill="#262046" d="M8 39h3v2H8zm21 0h3v2h-3z"/>
+          </g>
+          <path class="bot-foot" fill="#9e8fe6" stroke="#262046" d="M11 32h6v5h-7v-2h1z"/>
+          <path class="bot-foot bot-foot-right" fill="#9e8fe6" stroke="#262046" d="M23 32h6v3h1v2h-7z"/>
+          <path fill="#a9a2f5" stroke="#262046" d="M12 26h16v7H12z"/>
+          <path fill="#ffe2f2" d="M17 28h2v1h2v-1h2v2h-1v1h-1v1h-2v-1h-1v-1h-1z"/>
+          <path class="bot-hand-left" fill="#d5cdff" stroke="#262046" d="M8 25h5v4H9v2H5v-4h3z"/>
+          <path class="bot-hand" fill="#d5cdff" stroke="#262046" d="M27 25h5v2h3v4h-4v-2h-4z"/>
+          <path fill="#a9a2f5" stroke="#262046" d="M6 17h4v7H6zm24 0h4v7h-4z"/>
+          <g class="bot-ears" stroke="#262046">
+            <path fill="#ede3ff" d="M11 13V5h1V2h5v2h1v9zm11 0V6h1V3h5v2h1v8z"/>
+            <path fill="#ff9ecb" stroke="none" d="M13 5h3v7h-3zm11 1h3v6h-3z"/>
+          </g>
+          <path fill="#e1d6ff" stroke="#262046" d="M11 11h18v2h3v13h-2v2H10v-2H8V13h3z"/>
+          <path fill="#bcf8ff" d="M11 15h18v9h-2v2H13v-2h-2z"/>
+          <path fill="#fff" d="M12 12h6v1h-6zM12 15h4v1h-4z"/>
+          <g class="bot-eyes">
+            <path fill="#292242" d="M13 17h4v5h-4zm10 0h4v5h-4z"/>
+            <path fill="#fff" d="M14 17h1v2h-1zm10 0h1v2h-1z"/>
+          </g>
+          <path class="bot-happy-eyes" fill="#292242" d="M13 19h1v-1h2v1h1v2h-1v-1h-2v1h-1zm10 0h1v-1h2v1h1v2h-1v-1h-2v1h-1z"/>
+          <path class="bot-sleep-eyes" fill="#292242" d="M13 20h4v1h-4zm10 0h4v1h-4z"/>
+          <path class="bot-wink-eyes" fill="#292242" d="M13 20h4v1h-4zm10-3h4v5h-4z"/>
+          <path fill="#ff9cc9" d="M12 22h4v2h-4zm12 0h4v2h-4z"/>
+          <path class="bot-smile" fill="#292242" d="M18 21h1v1h2v-1h1v2h-1v1h-2v-1h-1z"/>
+          <path class="bot-o-mouth" fill="#292242" d="M19 21h2v1h1v2h-4v-2h1z"/>
+
+          <g class="bot-prop prop-shades">
+            <path fill="#1a1433" d="M11 16h7v5h-7zm11 0h7v5h-7zM18 17h4v1h-4zM9 16h2v1H9zm20 0h2v1h-2z"/>
+            <path fill="#ff9ecb" d="M12 17h2v1h-2zm11 0h2v1h-2z"/>
+          </g>
+          <g class="bot-prop prop-headset">
+            <path fill="#292242" d="M6 16h4v6H6zm24 0h4v6h-4z"/>
+            <path fill="none" stroke="#292242" stroke-width="1" d="M8 22v3h9"/>
+            <path fill="#ff7ac0" d="M16 24h3v2h-3z"/>
+          </g>
+          <g class="bot-prop prop-laptop">
+            <path fill="#2b2459" stroke="#e1d6ff" stroke-width=".8" d="M10 25h20v9H10z"/>
+            <g class="screen-call">
+              <path fill="#ff9ecb" d="M12 27h4v3h-4z"/>
+              <path fill="#bcf8ff" d="M18 27h4v3h-4z"/>
+              <path fill="#ffdd87" d="M24 27h4v3h-4z"/>
+              <path fill="#c9ff6e" d="M12 31h1v1h-1z"/>
+              <path class="call-live" fill="#ff5f7a" d="M26 31h2v1h-2z"/>
+            </g>
+            <g class="screen-code">
+              <path class="code-1" fill="#c9ff6e" d="M12 27h7v1h-7z"/>
+              <path class="code-2" fill="#7be6ff" d="M14 29h10v1H14z"/>
+              <path class="code-3" fill="#ff9ecb" d="M14 31h6v1h-6z"/>
+              <path class="code-cursor" fill="#fff" d="M21 31h1v1h-1z"/>
+            </g>
+            <path fill="#c9c2ef" stroke="#262046" stroke-width=".6" d="M7 34h26v2H7z"/>
+          </g>
+          <g class="bot-prop prop-mug">
+            <path fill="#fff" stroke="#262046" stroke-width=".8" d="M29 21h6v7h-6z"/>
+            <path fill="none" stroke="#262046" stroke-width=".8" d="M35 23h2v3h-2"/>
+            <path fill="#8a5a3c" d="M30 22h4v1h-4z"/>
+            <path fill="#ff9ecb" d="M31 25h2v1h-2z"/>
+            <path class="mug-steam" fill="none" stroke="#f4f1ff" stroke-width=".7" shape-rendering="auto" d="M31 20q-1-2 0-3t0-3m2 6q1-2 0-3t0-3"/>
+          </g>
+          <g class="bot-prop prop-paper">
+            <path fill="#fffdf3" stroke="#262046" stroke-width=".8" d="M26 13h12v17H26z"/>
+            <path fill="#b31b1b" d="M28 15h8v2h-8z"/>
+            <path fill="#9a93c8" d="M28 19h8v1h-8zm0 2h6v1h-6zm0 2h8v1h-8zm0 2h5v1h-5z"/>
+          </g>
+        </g>
+
+        <g class="bot-prop prop-ball">
+          <circle cx="34" cy="30" r="3.2" fill="#ff8a3c" stroke="#262046" stroke-width=".8" shape-rendering="auto"/>
+          <path fill="none" stroke="#262046" stroke-width=".5" shape-rendering="auto" d="M30.8 30h6.4M34 26.8v6.4"/>
+        </g>
+        <g class="bot-prop prop-juggle" shape-rendering="auto">
+          <circle class="jb jb-1" cx="8" cy="26" r="2" fill="#ff7ac0" stroke="#262046" stroke-width=".6"/>
+          <circle class="jb jb-2" cx="8" cy="26" r="2" fill="#7be6ff" stroke="#262046" stroke-width=".6"/>
+          <circle class="jb jb-3" cx="8" cy="26" r="2" fill="#ffdd87" stroke="#262046" stroke-width=".6"/>
+        </g>
+        <g class="bot-prop prop-bulb">
+          <path fill="#ffe66e" stroke="#262046" stroke-width=".8" d="M17-9h6v1h1v1h1v5h-1v1h-1v2h-6v-2h-1v-1h-1v-5h1v-1h1z"/>
+          <path fill="#fff7c2" d="M18-7h2v2h-2z"/>
+          <path fill="#c9c2ef" stroke="#262046" stroke-width=".6" d="M18 0h4v2h-4z"/>
+          <path class="bulb-rays" fill="none" stroke="#ffe66e" stroke-width="1" d="M12-5h-3m22 0h-3M14-11l-2-2m14 2 2-2M20-13v-3"/>
+        </g>
+        <g class="bot-prop prop-notes">
+          <text class="note-1" x="33" y="8">♪</text>
+          <text class="note-2" x="1" y="12">♫</text>
+          <text class="note-3" x="36" y="18">♪</text>
+        </g>
+        <g class="bot-prop prop-stars">
+          <text class="star-1" x="1" y="10">✦</text>
+          <text class="star-2" x="34" y="9">✧</text>
+          <text class="star-3" x="35" y="24">✦</text>
+        </g>
+        <rect class="bot-prop prop-flash" x="-6" y="-6" width="52" height="52" rx="20" fill="#fff"/>
+        <g class="bot-prop prop-bubble">
+          <path fill="#fff" stroke="#262046" stroke-width=".8" d="M29-9h22v9H38l-3 3v-3h-6z"/>
+          <g class="bubble-dots"><path fill="#5b4f99" d="M34-6h2v2h-2zm5 0h2v2h-2zm5 0h2v2h-2z"/></g>
+          <text class="say say-meeting" x="40" y="-2.6">LGTM ✓</text>
+          <text class="say say-coding" x="40" y="-2.6">it runs!</text>
+          <text class="say say-pose" x="40" y="-2.6">cheese!</text>
+          <text class="say say-idea" x="40" y="-2.6">eureka!</text>
+          <text class="say say-reading" x="40" y="-2.6">cite me</text>
+          <text class="say say-basketball" x="40" y="-2.6">swish!</text>
+        </g>
+        <path class="bot-prop prop-heart" fill="#ff7ac0" stroke="#262046" stroke-width=".6" d="M17 1h2v1h2V1h2v1h1v3h-1v1h-1v1h-1v1h-2V7h-1V6h-1V5h-1V2h1z"/>
+        <text class="bot-prop prop-sparkle" x="17" y="6">✦</text>
+        <g class="bot-prop prop-cookie" shape-rendering="auto">
+          <circle cx="34" cy="26" r="3" fill="#e9b07a" stroke="#262046" stroke-width=".6"/>
+          <path fill="#5b3a29" d="M33 25h1v1h-1zm2 1h1v1h-1zm-1 1.5h1v1h-1z"/>
+        </g>
+        <g class="bot-prop prop-zzz">
+          <text class="z-1" x="30" y="10">z</text>
+          <text class="z-2" x="34" y="5">Z</text>
+        </g>
+      </svg>
+    </div>
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Arushika Bansal, home">
+        <span class="wordmark-mark">AB</span>
+        <span class="wordmark-copy"><strong>ARUSHIKA BANSAL</strong><span>RESEARCHER · BUILDER</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Open navigation"
+      >
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#atlas">Work Atlas</a>
+        <a href="#publications">Publications</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-resume" href="assets/Arushika-Bansal-Resume.pdf" download>
+          <span>CV</span><span aria-hidden="true">↓</span>
+        </a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+          <span class="theme-icon" aria-hidden="true">☼</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+        <div class="hero-masthead">
+          <span>COMPUTER VISION &amp; AI</span>
+        </div>
+        <div class="hero-copy">
+          <h1 id="hero-title">Arushika</h1>
+          <p class="hero-role">Machine learning researcher &amp; engineer</p>
+          <div class="soundtrack-note" id="soundtrack">
+            <span class="soundtrack-disc" aria-hidden="true"></span>
+            <div>
+              <span class="soundtrack-track"><cite>Dreams</cite> · The Cranberries</span>
+              <span class="soundtrack-caption">For staying open to new beginnings, even before you know where they’ll lead.</span>
+            </div>
+          </div>
+          <p class="hero-intro">
+            I study how machines make sense of images, video, and 3D scenes. My work spans
+            computer vision, multimodal learning, and generative models.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button button-outline" href="mailto:abansal072003@gmail.com">Start a conversation <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="lab-panel" aria-label="Research map drawn as a Model Context Protocol network">
+          <div class="lab-panel-top">
+            <span><span class="figure-id">FIG. 01</span> MCP RESEARCH MAP</span>
+            <span class="live-state"><span id="mcp-connected">6</span> SERVERS CONNECTED</span>
+          </div>
+          <div class="portrait-controls">
+            <p id="portrait-hint">Drag toward a tool and release to select it · Tap the portrait to list tools<span class="visually-hidden">. Use arrow keys to move the portrait, or Tab to select a tool directly.</span></p>
+          </div>
+          <div class="research-map is-booting" role="group" aria-label="Research servers">
+            <svg class="map-lines" viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true">
+              <ellipse cx="300" cy="150" rx="136" ry="104"/>
+              <path class="is-selected" data-map-line="surgery" d="M300 150 85 50" style="--i:0"/>
+              <path data-map-line="generation" d="M300 150 515 50" style="--i:1"/>
+              <path data-map-line="signals" d="M300 150H85" style="--i:2"/>
+              <path data-map-line="systems" d="M300 150H515" style="--i:3"/>
+              <path data-map-line="reconstruction" d="M300 150 85 250" style="--i:4"/>
+              <path data-map-line="forecasting" d="M300 150 515 250" style="--i:5"/>
+            </svg>
+            <button type="button" class="map-center" id="map-portrait" aria-controls="map-detail" aria-label="Host: Arushika. List every server and tool" aria-describedby="portrait-hint">
+              <img src="assets/arushika-portrait.png" width="1448" height="1086" alt="" draggable="false">
+              <span class="host-tag" aria-hidden="true">HOST</span>
+            </button>
+            <button type="button" class="map-label" data-topic="surgery" data-server="msr-surgical" data-tool="track_instruments" data-org="Microsoft Research India" data-target="#msr-research" data-link="See surgical AI research" data-summary="Tracking instruments, segmenting surgical video, and stabilizing footage at Microsoft Research India." aria-pressed="true" aria-controls="map-detail">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 5H5v22h6m10 0h6V5h-6M9 17h4l2-6 3 10 2-4h3"/></svg><strong>Surgical video</strong><small class="server-id" aria-hidden="true">msr-surgical</small>
+            </button>
+            <button type="button" class="map-label" data-topic="generation" data-server="aaai-3dgen" data-tool="evaluate_generalization" data-org="AAAI GenPlan Workshop 2025" data-target="#aaai-paper" data-link="Explore the AAAI workshop paper" data-summary="Studying how training-data size and input representation affect the generalization of 3D generative models." aria-pressed="false" aria-controls="map-detail">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 4 11 6v12l-11 6-11-6V10zM5 10l11 6 11-6M16 16v12"/></svg><strong>3D generation</strong><small class="server-id" aria-hidden="true">aaai-3dgen</small>
+            </button>
+            <button type="button" class="map-label" data-topic="signals" data-server="redhen-gesture" data-tool="align_speech_and_pose" data-org="Red Hen Labs" data-target="#red-hen-research" data-link="Explore the Red Hen Labs research" data-summary="Using speech, pose, and gesture sequences to study how body movement relates to spoken language." aria-pressed="false" aria-controls="map-detail">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 13v6m5-9v12m5-16v20m5-16v12m5-9v6"/></svg><strong>Speech &amp; gesture</strong><small class="server-id" aria-hidden="true">redhen-gesture</small>
+            </button>
+            <button type="button" class="map-label" data-topic="systems" data-server="llm-agents" data-tool="call_device_tools" data-org="SmartTalk · COMSNET 2027" data-target="#smarttalk-paper" data-link="Explore the SmartTalk paper" data-summary="SmartTalk translates everyday requests into structured smart-home commands. Related systems work includes connecting an internal AI agent to its tools through MCP." aria-pressed="false" aria-controls="map-detail">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 5h8v8h-8zM4 20h8v7H4zm16 0h8v7h-8zM16 13v4M8 20v-3h16v3"/></svg><strong>LLMs &amp; devices</strong><small class="server-id" aria-hidden="true">llm-agents</small>
+            </button>
+            <button type="button" class="map-label" data-topic="reconstruction" data-server="cellid-3d" data-tool="video_to_point_cloud" data-org="Cellid" data-target="#cellid-experience" data-link="See the Cellid project" data-summary="Turning video into 3D point clouds and tuning depth estimation to reduce reconstruction time." aria-pressed="false" aria-controls="map-detail">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 6H5v5m17-5h5v5M5 21v5h5m12 0h5v-5"/><circle cx="11" cy="16" r="1"/><circle cx="16" cy="12" r="1"/><circle cx="20" cy="18" r="1"/><circle cx="15" cy="22" r="1"/></svg><strong>3D reconstruction</strong><small class="server-id" aria-hidden="true">cellid-3d</small>
+            </button>
+            <button type="button" class="map-label" data-topic="forecasting" data-server="wota-timeseries" data-tool="detect_anomalies" data-org="WOTA and forecasting projects" data-target="#wota-experience" data-link="See time-series work at WOTA" data-summary="Exploring anomalies in time-series data at WOTA and building hybrid models for crop yield and market-price forecasting." aria-pressed="false" aria-controls="map-detail">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 6v20h23M8 21l5-6 4 3 8-9m-5 0h5v5"/></svg><strong>Time-series modeling</strong><small class="server-id" aria-hidden="true">wota-timeseries</small>
+            </button>
+          </div>
+          <div class="map-detail mcp-console" id="map-detail">
+            <div class="console-bar">
+              <p class="map-instruction">JSON-RPC console · select a server or the host</p>
+              <button type="button" class="console-toggle" id="mcp-autoplay" aria-pressed="true">Pause demo</button>
+            </div>
+            <div class="console-log" aria-hidden="true">
+              <p class="rpc-line rpc-request"><span class="rpc-arrow">→</span> <code id="rpc-request">tools/call msr-surgical.track_instruments</code></p>
+              <p class="rpc-line rpc-response"><span class="rpc-arrow">←</span> <code id="rpc-status">result · Microsoft Research India</code></p>
+            </div>
+            <div class="map-preview" id="mcp-preview" aria-live="polite" aria-atomic="true">
+              <strong>Surgical video</strong>
+              <p>Tracking instruments, segmenting surgical video, and stabilizing footage at Microsoft Research India.</p>
+            </div>
+            <a href="#msr-research">See surgical AI research</a>
+          </div>
+        </div>
+
+        <div class="hero-footer hero-current">
+          <span class="current-label"><span class="status-pulse" aria-hidden="true"></span> CURRENTLY</span>
+          <a class="current-role" href="#msr-research">Visiting Researcher · <strong>Microsoft Research India</strong></a>
+          <a class="hero-bulletin-link" href="#now">TO THE BULLETIN <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="now-section" id="now" aria-labelledby="now-title">
+        <div class="section-shell now-inner">
+          <div class="now-heading">
+            <div><p class="section-overline">THE RESEARCH BULLETIN</p>
+              <h2 id="now-title">Life &amp; work these days.</h2></div>
+            <p>What I’m working on now, plus a few milestones along the way.</p>
+            <div class="soundtrack-note">
+              <span class="soundtrack-disc" aria-hidden="true"></span>
+              <div>
+                <span class="soundtrack-track"><cite>Don’t Stop Me Now</cite> · Queen</span>
+                <span class="soundtrack-caption">For the rare, wonderful rush of getting completely carried away by what you’re doing.</span>
+              </div>
+            </div>
+          </div>
+          <div class="now-bulletin">
+            <div class="now-masthead">
+              <span><span class="now-dot" aria-hidden="true"></span> RESEARCH DESK</span>
+              <span class="now-count" aria-hidden="true"></span>
+            </div>
+            <div class="now-stories" id="now-stories">
+            <a class="now-card" href="#msr-research">
+              <span>VISITING RESEARCHER · MICROSOFT RESEARCH INDIA</span>
+              <h3>Surgical video understanding <i aria-hidden="true">↗</i></h3>
+              <p>Tracking instruments, segmenting surgical video, and stabilizing footage in collaboration with the University of Bonn.</p>
+            </a>
+            <a class="now-card" href="#point-jepa-research">
+              <span>IN PROGRESS · SAINT MARY’S UNIVERSITY</span>
+              <h3>Scaling Point-JEPA to large 3D scenes <i aria-hidden="true">↗</i></h3>
+              <p>Working with Prof. Jiju Poovvancheri to scale point-cloud representation learning to large 3D scenes.</p>
+            </a>
+            <a class="now-card" href="#tango-research">
+              <span>IN PROGRESS · 3D EDITING</span>
+              <h3>Extending TANGO <i aria-hidden="true">↗</i></h3>
+              <p>Exploring ways to improve 3D editing with a Microsoft Research colleague.</p>
+            </a>
+            <a class="now-card" href="#chalmers-research">
+              <span>IN PROGRESS · CHALMERS</span>
+              <h3>LLMs for image matching <i aria-hidden="true">↗</i></h3>
+              <p>Investigating how language models can help match images.</p>
+            </a>
+            <a class="now-card" href="#smarttalk-paper">
+              <span>RECENT MILESTONE · COMSNET 2027</span>
+              <h3>SmartTalk selected <i aria-hidden="true">↗</i></h3>
+              <p>Our paper on running LLM-driven smart-home controls on edge devices.</p>
+            </a>
+            <a class="now-card" href="#uit-research">
+              <span>FROM THE ARCHIVE · UiT BIO-AI LAB</span>
+              <h3>3D model generalization <i aria-hidden="true">↗</i></h3>
+              <p>Studied how data size and representation affect the shapes a model can generate.</p>
+            </a>
+            </div>
+            <div class="now-controls" hidden>
+              <button type="button" class="now-play" aria-controls="now-stories">Pause rotation</button>
+              <div class="now-steps" role="group" aria-label="Browse research stories">
+                <button type="button" data-now-step="-1" aria-controls="now-stories" aria-label="Previous story">← Back</button>
+                <button type="button" data-now-step="1" aria-controls="now-stories" aria-label="Next story">Next →</button>
+              </div>
+              <span class="visually-hidden now-status" role="status"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell about-section" id="about">
+        <div class="section-marker"><span>00</span><span>THE RESEARCHER</span></div>
+        <div class="about-grid">
+          <div class="about-heading">
+            <p class="section-overline">A LITTLE CONTEXT</p>
+            <h2>One question often leads to <em>another.</em></h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              My path into machine learning research began at Red Hen Labs, studying how speech
+              and gesture relate. It introduced me to OpenPose, autoencoders, speech processing,
+              and the value of bringing different disciplines together.
+            </p>
+            <p>
+              At UiT Norway, I moved into 3D generation and the question of generalization.
+              Since then, I’ve worked on production AI systems, anomaly detection, scene
+              reconstruction, and now computer vision for surgical applications.
+            </p>
+            <p>
+              I’m especially interested in computer vision, NLP, and 3D vision at the
+              intersections with biomedical applications and emotion-aware systems. My constant:
+              careful experiments, useful collaboration, and honest evaluation.
+            </p>
+            <a class="inline-link" href="#research">Follow the research trail <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+        <div class="research-principles">
+          <article><span>01</span><strong>Start with the question</strong><p>Understand the task before choosing the model.</p></article>
+          <article><span>02</span><strong>Experiment with care</strong><p>Compare methods, representations, and real constraints.</p></article>
+          <article><span>03</span><strong>Build for the world</strong><p>Make findings useful beyond the paper or benchmark.</p></article>
+        </div>
+      </section>
+
+      <section class="projects-section section-band" id="projects">
+        <div class="section-shell">
+          <div class="section-marker"><span>01</span><span>PROJECTS</span></div>
+          <div class="section-heading project-editorial-heading">
+            <div>
+              <p class="section-overline">THE PROJECT GALLERY</p>
+              <h2>Projects &amp; <em>technical work.</em></h2>
+            </div>
+            <p class="section-description">
+              From a voice-controlled room to ink hidden in an ancient scroll.
+              Pick a project to bring it onto the main stage. Each illustrated demo shows what the system does and what to look for.
+            </p>
+          </div>
+
+          <div class="project-controls">
+            <div class="filter-list" role="group" aria-label="Filter projects">
+              <button class="filter-chip is-active" type="button" data-project-filter="all" aria-pressed="true">All work</button>
+              <button class="filter-chip" type="button" data-project-filter="vision" aria-pressed="false">Vision &amp; 3D</button>
+              <button class="filter-chip" type="button" data-project-filter="systems" aria-pressed="false">AI systems</button>
+              <button class="filter-chip" type="button" data-project-filter="multimodal" aria-pressed="false">Multimodal</button>
+              <button class="filter-chip" type="button" data-project-filter="foundations" aria-pressed="false">Early projects</button>
+            </div>
+            <label class="project-search">
+              <span aria-hidden="true">⌕</span>
+              <span class="visually-hidden">Search projects</span>
+              <input id="project-search" type="search" placeholder="Search projects" autocomplete="off">
+            </label>
+          </div>
+          <div id="project-preview" class="project-preview" hidden>
+            <div class="project-preview-content" id="project-preview-content"></div>
+            <button type="button" class="scene-toggle" aria-pressed="false" aria-controls="project-preview-content">Pause animation</button>
+          </div>
+          <div class="project-result-line">
+            <h3 id="project-picker-title">Choose a project</h3>
+            <p id="project-result-count" aria-live="polite"></p>
+          </div>
+          <div class="project-grid" id="project-grid" role="group" aria-labelledby="project-picker-title"></div>
+          <div class="empty-state" id="project-empty" hidden>
+            <span aria-hidden="true">∅</span><p>No matching work yet. Clear the search or choose another filter.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell research-section" id="research">
+        <div class="section-marker"><span>02</span><span>RESEARCH EXPERIENCE</span></div>
+        <div class="section-heading research-heading">
+          <div>
+            <p class="section-overline">QUESTIONS THAT KEEP MOVING</p>
+            <h2>Research <em>experience.</em></h2>
+          </div>
+          <p class="section-description">
+            Three labs, connected by a curiosity about how models represent the world —
+            from human movement and 3D shapes to the operating room.
+          </p>
+        </div>
+
+        <div class="research-layout">
+          <ol class="career-timeline" role="list" aria-label="Research roles, newest first">
+            <li class="career-event" id="msr-research">
+              <p class="career-date"><time datetime="2026-06">Jun 2026</time> – <span>Present</span></p>
+              <div class="research-entry-content">
+                <h3>Visiting Researcher <span>@ Microsoft Research India</span></h3>
+                <p class="entry-context">Bengaluru, India <span>·</span> with the University of Bonn</p>
+                <p>
+                  Researching at the intersection of machine learning and surgical applications.
+                  Current threads include surgical-video understanding, tool tracking,
+                  segmentation, and video stabilization.
+                </p>
+                <div class="entry-tags"><span>COMPUTER VISION</span><span>VIDEO</span><span>MEDICAL AI</span></div>
+              </div>
+            </li>
+            <li class="career-event" id="uit-research">
+              <p class="career-date"><time datetime="2023-12">Dec 2023</time> – <time datetime="2025-02">Feb 2025</time></p>
+              <div class="research-entry-content">
+                <h3>Research Intern <span>@ UiT Norway · Bio-AI Lab</span></h3>
+                <p class="entry-context">Remote collaboration <span>·</span> with Abhinanda Punnakal &amp; Prof. Dilip K. Prasad</p>
+                <p>
+                  Studied class-agnostic 3D generation with autoencoder and latent-diffusion
+                  approaches. Explored how training-data size and input representation affect
+                  generalization, including 3DShape2VecSet and distributed training.
+                </p>
+                <div class="entry-tags"><span>GENERATIVE MODELS</span><span>3D VISION</span><span>GENERALIZATION</span></div>
+              </div>
+            </li>
+            <li class="career-event" id="red-hen-research">
+              <p class="career-date"><time datetime="2023-06">Jun 2023</time> – <time datetime="2023-09">Sep 2023</time></p>
+              <div class="research-entry-content">
+                <h3>Research Intern <span>@ Red Hen Labs</span></h3>
+                <p class="entry-context">Remote <span>·</span> mentored by Swadesh Jana</p>
+                <p><a href="https://cognitivescience.case.edu/2023/03/google-summer-of-code-2023/">Case Western Reserve University</a> in Cleveland announced Red Hen Lab’s GSoC 2023 participation.</p>
+                <p>
+                  Explored how spoken words relate to gesture and pose. Proposed a convolutional
+                  recurrent autoencoder to capture temporal and multimodal dependencies in
+                  speech, pose, and gesture sequences.
+                </p>
+                <div class="entry-tags"><span>OPENPOSE</span><span>SPEECH</span><span>LATENT REPRESENTATIONS</span></div>
+              </div>
+            </li>
+          </ol>
+
+          <aside class="research-aside" aria-labelledby="research-threads">
+            <h3 id="research-threads">Ongoing research threads</h3>
+            <div class="aside-card aside-current" id="tango-research">
+              <div class="aside-card-top"><span>OPEN THREAD / A</span><span class="aside-spark">✳</span></div>
+              <span class="aside-category">3D EDITING</span>
+              <h3>Extending TANGO</h3>
+              <p>Investigating extensions to TANGO for improved 3D editing with a Microsoft Research colleague.</p>
+              <span class="aside-status">RESEARCH IN PROGRESS <i></i></span>
+            </div>
+            <div class="aside-card" id="chalmers-research">
+              <div class="aside-card-top"><span>OPEN THREAD / B</span><span class="aside-spark">⌁</span></div>
+              <span class="aside-category">IMAGE MATCHING</span>
+              <h3>LLMs for visual connections</h3>
+              <p>Exploring LLM-based image matching with David NordStorm at Chalmers University of Technology.</p>
+              <span class="aside-status">RESEARCH IN PROGRESS <i></i></span>
+            </div>
+            <div class="aside-card" id="point-jepa-research">
+              <div class="aside-card-top"><span>OPEN THREAD / C</span><span class="aside-spark" aria-hidden="true">◇</span></div>
+              <span class="aside-category">3D REPRESENTATION LEARNING</span>
+              <h3>Scaling Point-JEPA</h3>
+              <p>Collaborating with <a class="resource-link" href="https://cs.smu.ca/~jiju/" target="_blank" rel="noopener noreferrer">Prof. Jiju Poovvancheri</a> at Saint Mary’s University to scale Point-JEPA to large 3D scenes.</p>
+              <span class="aside-status">RESEARCH IN PROGRESS <i></i></span>
+            </div>
+            <div class="research-focus">
+              <span>RESEARCH INTERSECTIONS</span>
+              <p>Computer vision <b>×</b> 3D vision <b>×</b> language <b>×</b> biomedical applications</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="experience-section section-band" id="experience">
+        <div class="section-shell">
+          <div class="section-marker"><span>03</span><span>PROFESSIONAL EXPERIENCE</span></div>
+          <div class="section-heading">
+            <div>
+              <p class="section-overline">INDUSTRY, PROTOTYPES, PRODUCTION</p>
+              <h2>Professional <em>experience.</em></h2>
+            </div>
+            <p class="section-description">
+              Applied machine learning across agent infrastructure, anomaly detection,
+              real-time computer vision, and predictive modeling.
+            </p>
+          </div>
+          <ol class="career-timeline experience-list" role="list" aria-label="Professional roles, newest first">
+            <li class="career-event experience-row" id="rakuten-experience">
+              <p class="career-date"><time datetime="2026-01">Jan 2026</time> – <time datetime="2026-04">Apr 2026</time></p>
+              <div class="experience-main">
+                <div><h3>Text-to-Image Project <span>· Rakuten</span></h3>
+                  <p>Worked on a text-to-image model for rendering text in poster layouts, with fine-grained control over typography—including font, color, capitalization, and other font options.</p>
+                  <div class="experience-tags"><span>TEXT-TO-IMAGE</span><span>TEXT RENDERING</span><span>TYPOGRAPHY CONTROL</span></div>
+                </div>
+              </div>
+              <div class="experience-proof experience-proof-word"><strong>TEXT → IMAGE</strong><span>POSTER TYPOGRAPHY</span></div>
+            </li>
+            <li class="career-event experience-row" id="salesforce-experience">
+              <p class="career-date"><time datetime="2025-05">May</time> – <time datetime="2025-07">Jul 2025</time></p>
+              <div class="experience-main">
+                <div><h3>AMTS Intern <span>· Salesforce</span></h3>
+                  <p class="entry-context">Hyderabad, India</p>
+                  <p>Built and deployed a Model Context Protocol server for an internal AI agent. Focused on prompt engineering and fault-tolerant, scalable interactions between the agent and its tools.</p>
+                  <div class="experience-tags"><span>MODEL CONTEXT PROTOCOL</span><span>AGENT SYSTEMS</span><span>PRODUCTION</span></div>
+                </div>
+              </div>
+              <div class="experience-proof"><strong>1,000+</strong><span>REQUESTS / DAY</span></div>
+            </li>
+            <li class="career-event experience-row" id="cellid-experience">
+              <p class="career-date"><time datetime="2024-04">Apr</time> – <time datetime="2024-10">Oct 2024</time></p>
+              <div class="experience-main">
+                <div><h3>Scene Reconstruction <span>· Cellid</span></h3>
+                  <p>Worked on video-to-point-cloud reconstruction. Tuned depth maps, region of interest, PatchMatch iterations, and resolution to improve efficiency and reduce reconstruction time.</p>
+                  <div class="experience-tags"><span>3D RECONSTRUCTION</span><span>VIDEO</span><span>POINT CLOUDS</span></div>
+                </div>
+              </div>
+              <div class="experience-proof experience-proof-word"><strong>VIDEO → 3D</strong><span>SCENE PIPELINE</span></div>
+            </li>
+            <li class="career-event experience-row" id="wota-experience">
+              <p class="career-date"><time datetime="2024-06">Jun</time> – <time datetime="2024-07">Jul 2024</time></p>
+              <div class="experience-main">
+                <div><h3>ML Intern <span>· WOTA Corp.</span></h3>
+                  <p class="entry-context">Tokyo, Japan</p>
+                  <p>Evaluated time-series anomaly-detection algorithms on self-generated simulations. Compared high-frequency and aggregated data, contributing to a reported 13% improvement in results; also improved communication between existing functions and fixed critical bugs in WOTA’s codebase.</p>
+                  <div class="experience-tags"><span>TIME SERIES</span><span>ANOMALY DETECTION</span><span>SIMULATION</span></div>
+                </div>
+              </div>
+              <div class="experience-proof"><strong>13%</strong><span>RESULT IMPROVEMENT</span></div>
+            </li>
+            <li class="career-event experience-row" id="quidich-experience">
+              <p class="career-date"><time datetime="2023-10">Oct 2023</time> – <time datetime="2024-01">Jan 2024</time></p>
+              <div class="experience-main">
+                <div><h3>Computer Vision Intern <span>· Quidich Innovation Labs</span></h3>
+                  <p class="entry-context">Remote</p>
+                  <p>Compared YOLOv1–YOLOv8 and DINO for live sports-video tracking; tested accuracy–speed trade-offs and Kalman-filter tracking.</p>
+                  <div class="experience-tags"><span>YOLO · DINO</span><span>DETECTION</span><span>TRACKING</span></div>
+                </div>
+              </div>
+              <div class="experience-proof"><strong>50 FPS</strong><span>18% FASTER INFERENCE</span></div>
+            </li>
+            <li class="career-event experience-row" id="farmoid-experience">
+              <p class="career-date"><time datetime="2023-10">Oct</time> – <time datetime="2023-12">Dec 2023</time></p>
+              <div class="experience-main">
+                <div><h3>ML / AI Developer Intern <span>· Farmoid Robotech</span></h3>
+                  <p>Collected problem-specific data, reviewed research, and combined stepwise regression, ARIMA, and nonlinear SVM approaches for yield and market-price prediction.</p>
+                  <div class="experience-tags"><span>FORECASTING</span><span>ARIMA</span><span>SVM</span></div>
+                </div>
+              </div>
+              <div class="experience-proof experience-proof-word"><strong>HYBRID</strong><span>MODEL DESIGN</span></div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section-shell achievements-section" id="achievements">
+        <div class="section-marker"><span>04</span><span>ACHIEVEMENTS</span></div>
+        <div class="section-heading">
+          <div>
+            <p class="section-overline">MILESTONES, NOT JUST METRICS</p>
+            <h2>Proof of <em>curiosity.</em></h2>
+          </div>
+          <p class="section-description">
+            Competition results, open-source contributions, recognition, and leadership —
+            kept separate from the work itself.
+          </p>
+        </div>
+        <div class="achievement-filters" role="group" aria-label="Filter achievements">
+          <button type="button" class="achievement-filter is-active" data-achievement-filter="all" aria-pressed="true">All milestones</button>
+          <button type="button" class="achievement-filter" data-achievement-filter="competition" aria-pressed="false">Competitions</button>
+          <button type="button" class="achievement-filter" data-achievement-filter="recognition" aria-pressed="false">Recognition</button>
+          <button type="button" class="achievement-filter" data-achievement-filter="community" aria-pressed="false">Open source &amp; community</button>
+        </div>
+        <p class="achievement-result" id="achievement-result" aria-live="polite"></p>
+        <div class="achievement-grid" id="achievement-grid"></div>
+      </section>
+
+      <section class="atlas-section section-band" id="atlas" aria-labelledby="atlas-heading">
+        <div class="section-shell">
+          <div class="section-marker"><span>05</span><span>GLOBAL WORK ATLAS</span></div>
+          <div class="section-heading">
+            <div>
+              <p class="section-overline">PAPERS, LABS &amp; TEAMS</p>
+              <h2 id="atlas-heading">Where my work <em>connects.</em></h2>
+            </div>
+            <p class="section-description">
+              Pick a city for an illustrated postcard and the work behind it: research collaborations, industry projects, and conference papers.
+            </p>
+          </div>
+          <div class="atlas-grid">
+            <div class="atlas-map">
+              <div class="panel-topline"><span>INTERACTIVE GLOBE</span><span id="atlas-location-count"></span></div>
+              <div class="globe-stage">
+                <canvas id="atlas-globe" tabindex="0" role="img"
+                  aria-label="World globe of work locations. Drag or use arrow keys to rotate. Press Enter to center the selected city. Use the city buttons to choose any location."></canvas>
+              </div>
+              <p class="globe-hint">Drag to rotate · Tap a pin to explore</p>
+              <ul class="atlas-legend" aria-label="Pin legend">
+                <li data-kind="conference">Conference</li>
+                <li data-kind="industry">Industry</li>
+                <li data-kind="research">Research or education</li>
+                <li data-kind="mixed">Multiple categories</li>
+              </ul>
+            </div>
+            <div class="atlas-directory">
+              <h3 class="atlas-directory-title">Explore by city</h3>
+              <div class="globe-controls" id="atlas-cities" role="group" aria-label="Choose a city"></div>
+              <div id="atlas-details">
+                <div class="atlas-postcard">
+                  <div class="atlas-address">
+                    <p class="atlas-postmark" aria-hidden="true">WORK ATLAS <span id="atlas-postcard-number"></span></p>
+                    <h3 id="atlas-city"></h3>
+                    <p class="atlas-coords" id="atlas-coords"></p>
+                  </div>
+                  <figure class="atlas-landmark">
+                    <svg id="atlas-landmark-art" viewBox="0 0 96 62" aria-hidden="true" focusable="false">
+                      <circle cx="74" cy="16" r="8"></circle>
+                      <path id="atlas-landmark-outline"></path>
+                    </svg>
+                    <figcaption id="atlas-landmark-caption"></figcaption>
+                  </figure>
+                </div>
+                <ul class="atlas-entries" id="atlas-entries"></ul>
+              </div>
+              <p class="visually-hidden" id="atlas-status" role="status"></p>
+              <noscript><p>Enable JavaScript to explore the globe, or browse the <a href="#research">research</a>, <a href="#experience">experience</a>, and <a href="#publications">publications</a> sections.</p></noscript>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="publication-section section-band" id="publications">
+        <div class="section-shell">
+          <div class="section-marker"><span>06</span><span>PUBLICATIONS &amp; EDUCATION</span></div>
+          <div class="section-heading">
+            <div>
+              <p class="section-overline">RESEARCH OUTPUT</p>
+              <h2>From experiments <em>to papers.</em></h2>
+            </div>
+            <p class="section-description">
+              Two conference selections, from 3D model generalization to running language models on smart-home hardware.
+            </p>
+          </div>
+
+          <div class="publication-list">
+          <article class="publication-card" id="smarttalk-paper">
+            <div class="publication-copy">
+              <div class="publication-meta"><span>COMSNET 2027 · BENGALURU, INDIA</span><span>SELECTED</span></div>
+              <h3>SmartTalk: Toward Practical LLM-Driven Control for Smart-Home IoT Systems</h3>
+              <p class="publication-authors">Ujjansh Sundram, <u class="author-self">Arushika</u>, Pankaj Choudhury, Alakesh Kalita</p>
+              <p>
+                SmartTalk turns natural-language requests into structured smart-home commands.
+                It combines fine-tuning, model compression, and retrieval-based personalization.
+                The paper introduces SmartTalkBench (100,000 command–JSON pairs) and evaluates
+                deployment on Raspberry Pi 5 and NVIDIA Jetson Orin NX.
+              </p>
+              <div class="publication-tags"><span>EDGE AI</span><span>SMART-HOME IoT</span><span>QLoRA</span><span>RAG</span></div>
+              <button class="copy-citation" data-citation="U. Sundram, Arushika, P. Choudhury, and A. Kalita, &quot;SmartTalk: Toward Practical LLM-Driven Control for Smart-Home IoT Systems,&quot; selected for COMSNET 2027, Bengaluru, India." type="button">Copy citation <span aria-hidden="true">⧉</span></button>
+            </div>
+          </article>
+          <article class="publication-card" id="aaai-paper">
+            <div class="publication-copy">
+              <div class="publication-meta"><span>AAAI GENPLAN WORKSHOP</span><span>2025 · ACCEPTED</span></div>
+              <h3>On Generalization of 3D Generative Models</h3>
+              <p class="publication-authors"><u class="author-self">A. Bansal</u>, A. Punnakkal, D. K. Prasad</p>
+              <p>
+                Investigates the generalization of class-agnostic 3D generative models, including
+                how training-data size and input representation affect generation.
+              </p>
+              <div class="publication-tags"><span>CLASS-AGNOSTIC 3D</span><span>VAE</span><span>LATENT DIFFUSION</span><span>GENERALIZATION</span></div>
+              <div class="publication-actions">
+                <a class="resource-link" href="https://aair-lab.github.io/genplan25/papers/21.pdf" target="_blank" rel="noopener noreferrer">Read the workshop paper <span aria-hidden="true">↗</span></a>
+                <button class="copy-citation" data-citation="A. Bansal, A. Punnakkal, and D. K. Prasad, &quot;On Generalization of 3D Generative Models,&quot; AAAI GenPlan Workshop, 2025." type="button">Copy citation <span aria-hidden="true">⧉</span></button>
+              </div>
+            </div>
+          </article>
+          </div>
+
+          <div class="academic-grid">
+            <article class="education-panel" id="dhanbad-education">
+              <div class="panel-topline"><span>EDUCATION</span><span>2021 — 2026</span></div>
+              <div class="education-mark" aria-hidden="true">∑</div>
+              <h3>Integrated M.Tech</h3>
+              <p class="education-subject">Mathematics &amp; Computing</p>
+              <p>Indian Institute of Technology (ISM), Dhanbad</p>
+              <div class="coursework"><span>SELECTED COURSEWORK</span><p>Data Structures &amp; Algorithms · Probability &amp; Statistics · GPU Computing · Operating Systems · DBMS · Optimization · Data Mining</p></div>
+            </article>
+            <article class="toolkit-panel">
+              <div class="panel-topline"><span>RESEARCH TOOLKIT</span></div>
+              <h3>Tools I reach for.</h3>
+              <div class="toolkit-group"><span>LANGUAGES</span><div><i>Python</i><i>C++</i><i>C</i><i>SQL</i></div></div>
+              <div class="toolkit-group"><span>FRAMEWORKS</span><div><i>PyTorch</i><i>TensorFlow / Keras</i><i>OpenCV</i><i>scikit-learn</i><i>spaCy</i></div></div>
+              <div class="toolkit-group"><span>RESEARCH AREAS</span><div><i>Computer vision</i><i>Video understanding</i><i>3D vision</i><i>NLP</i><i>Time series</i><i>Generative models</i><i>GANs</i></div></div>
+            </article>
+          </div>
+          <section class="certifications" aria-labelledby="certifications-title">
+            <h3 id="certifications-title">Certifications &amp; professional development</h3>
+            <div class="certification-grid">
+              <div>
+                <h4>Machine learning &amp; deep learning</h4>
+                <ul>
+                  <li>Machine Learning <small>Andrew Ng</small></li>
+                  <li><a class="resource-link" href="https://www.coursera.org/verify/W2U4PV3SVNRL" target="_blank" rel="noopener noreferrer">Neural Networks and Deep Learning <span aria-hidden="true">↗</span></a><small>Andrew Ng</small></li>
+                  <li><a class="resource-link" href="https://www.coursera.org/verify/YUWJK6SHFFZT" target="_blank" rel="noopener noreferrer">Improving Deep Neural Networks <span aria-hidden="true">↗</span></a><small>Andrew Ng</small></li>
+                  <li><a class="resource-link" href="https://www.coursera.org/verify/3KR9T2SGBFU4" target="_blank" rel="noopener noreferrer">Convolutional Neural Networks <span aria-hidden="true">↗</span></a><small>Andrew Ng</small></li>
+                  <li>Generative Adversarial Networks (GANs) <small>Coursera</small></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Programming &amp; web development</h4>
+                <ul>
+                  <li><a class="resource-link" href="https://www.udemy.com/certificate/UC-56d23bdd-b8a2-40cd-958e-b9857a0c42dc/" target="_blank" rel="noopener noreferrer">C Programming <span aria-hidden="true">↗</span></a><small>Udemy</small></li>
+                  <li><a class="resource-link" href="https://trainings.internshala.com/s/v/307012/e023b1f6" target="_blank" rel="noopener noreferrer">Full Stack Web Development with AI <span aria-hidden="true">↗</span></a><small>Internshala</small></li>
+                </ul>
+                <h4>Events</h4>
+                <ul>
+                  <li>Encore 2026 <small>Glance &amp; InMobi · Bengaluru</small></li>
+                  <li>Academic Summit 2026 <small>Microsoft Research</small></li>
+                  <li>IISc Bangalore Open Day <small>Indian Institute of Science, Bengaluru</small></li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="section-shell contact-shell">
+          <div class="section-marker"><span>07</span><span>LET’S CONNECT</span></div>
+          <div class="contact-grid">
+            <div>
+              <p class="section-overline">OPEN TO IDEAS, QUESTIONS &amp; COLLABORATION</p>
+              <h2>What should we <em>figure out next?</em></h2>
+              <div class="soundtrack-note">
+                <span class="soundtrack-disc" aria-hidden="true"></span>
+                <div>
+                  <span class="soundtrack-track"><cite>Betty’s in the Band</cite> · Abigail Rose &amp; Weston Hunter</span>
+                  <span class="soundtrack-caption">For the joy of discovering a song and immediately knowing who to send it to.</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="contact-label">WRITE A NOTE</span>
+              <a class="contact-email" href="mailto:abansal072003@gmail.com">abansal072003@gmail.com <span aria-hidden="true">↗</span></a>
+              <button class="copy-email" id="copy-email" type="button">Copy email <span aria-hidden="true">⧉</span></button>
+              <a class="github-link" href="https://github.com/ArushikaBansal" target="_blank" rel="noreferrer">Explore my GitHub <span aria-hidden="true">↗</span></a>
+              <div class="contact-profiles" role="group" aria-label="More public profiles">
+                <a href="https://www.linkedin.com/in/arushika-bansal-a47098219/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                <a href="https://scholar.google.com/citations?user=IXZ3hY0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
+                <a href="https://www.kaggle.com/arushikabansal" target="_blank" rel="noopener noreferrer">Kaggle <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+          <footer class="site-footer">
+            <a class="footer-brand" href="#top">AB <span>ARUSHIKA BANSAL</span></a>
+            <span>BUILT WITH CURIOSITY · <span id="current-year">2026</span></span>
+            <a href="#top">BACK TO THE TOP ↑</a>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-shell">
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="Close project details">×</button>
+        <div id="dialog-content"></div>
+      </div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
