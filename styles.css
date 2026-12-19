@@ -1603,6 +1603,66 @@ h2 {
   text-underline-offset: 4px;
 }
 
+.section-help {
+  width: fit-content;
+  max-width: 100%;
+  margin: 8px 0 14px;
+  text-align: left;
+}
+
+.section-help summary {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  list-style: none;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--page-raised);
+  color: var(--cyan);
+  font: 650 18px/1 var(--serif);
+  cursor: pointer;
+}
+
+.section-help summary::-webkit-details-marker {
+  display: none;
+}
+
+.section-help[open] > p {
+  max-width: 58ch;
+  margin: 6px 0 0;
+  padding: 8px 12px;
+  border-inline-start: 2px solid var(--cyan);
+  background: var(--page-raised);
+  color: var(--muted);
+  font: 400 13px/1.5 var(--sans);
+}
+
+.explore-welcome {
+  width: min(520px, calc(100vw - 32px));
+  max-height: calc(100dvh - 40px);
+  overflow-y: auto;
+  padding: 26px;
+  border: 1px solid var(--line-strong);
+  border-radius: 20px;
+  background: var(--page-raised);
+  color: var(--ink);
+}
+
+.explore-welcome::backdrop {
+  background: #08061ccc;
+}
+
+.explore-welcome p,
+.explore-welcome li {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.explore-welcome li + li {
+  margin-top: 8px;
+}
+
 .now-section {
   border-block: 1px solid var(--line);
   background: color-mix(in srgb, var(--band) 69%, transparent);

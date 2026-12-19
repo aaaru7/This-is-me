@@ -947,6 +947,71 @@ updateScrollEffects();
   if (autoplay) scheduleAutoplay(2600);
 })();
 
+(function initExploreHelp() {
+  const welcome = document.querySelector("#explore-welcome");
+  const guides = document.querySelectorAll(".section-help");
+  const observer = new IntersectionObserver((entries) => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting || welcome.open) continue;
+      observer.unobserve(target);
+      target.open = true;
+    }
+  }, { rootMargin: "-88px 0px 0px", threshold: 0.5 });
+
+  for (const guide of guides) {
+    const summary = guide.querySelector("summary");
+    let timer;
+    let hovered = false;
+    const clearTimer = () => clearTimeout(timer);
+    function scheduleMinimize() {
+      clearTimer();
+      if (guide.open && !hovered && !guide.contains(document.activeElement)) {
+        timer = setTimeout(() => { guide.open = false; }, 12000);
+      }
+    }
+    guide.addEventListener("toggle", () => {
+      observer.unobserve(guide);
+      scheduleMinimize();
+    });
+    guide.addEventListener("pointerenter", (event) => {
+      if (event.pointerType !== "mouse") return;
+      hovered = true;
+      clearTimer();
+      if (!welcome.open) guide.open = true;
+    });
+    guide.addEventListener("pointerleave", (event) => {
+      if (event.pointerType !== "mouse") return;
+      hovered = false;
+      scheduleMinimize();
+    });
+    guide.addEventListener("focusin", clearTimer);
+    guide.addEventListener("focusout", (event) => {
+      if (!guide.contains(event.relatedTarget) && guide.open && !hovered) {
+        clearTimer();
+        timer = setTimeout(() => { guide.open = false; }, 12000);
+      }
+    });
+    summary.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && guide.open) guide.open = false;
+    });
+  }
+
+  document.querySelector("#open-explore").addEventListener("click", () => {
+    welcome.showModal();
+  });
+  document.querySelector("#close-welcome").addEventListener("click", () => welcome.close());
+  welcome.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      event.preventDefault();
+      welcome.close();
+    }
+  });
+  welcome.addEventListener("close", () => guides.forEach((guide) => {
+    if (!guide.open) observer.observe(guide);
+  }), { once: true });
+  welcome.showModal();
+})();
+
 (function initPixelCompanion() {
   const bot = document.querySelector("#pixel-companion");
   const pose = bot.querySelector(".bot-pose");
